@@ -974,23 +974,24 @@ def confirm_payment():
     tracking = generate_tracking_number()
 
     orders.append({
-        "tracking": tracking,
-        "customer": session["username"],
-        "customer_name": customer_name,
-        "address": address,
-        "product": p["name"],
-        "brand": p["brand"],
-        "category": p["category"],
-        "size": size,
-        "quantity": quantity,
-        "price": p["price"],
-        "subtotal": p["price"] * quantity,
-        "payment_method": payment_method,
-        "date": now.strftime("%B %d, %Y"),
-        "time": now.strftime("%I:%M:%S %p"),
-        "status": "Processing",
-        "type": "Single Purchase"
-    })
+    "tracking": tracking,
+    "customer": session["username"],
+    "customer_name": customer_name,
+    "address": address,
+    "product": p["name"],
+    "brand": p["brand"],
+    "category": p["category"],
+    "size": size,
+    "quantity": quantity,
+    "price": p["price"],
+    "subtotal": p["price"] * quantity,
+    "payment_method": payment_method,
+    "date": now.strftime("%B %d, %Y"),
+    "time": now.strftime("%I:%M:%S %p"),
+    "datetime": now,
+    "status": "Processing",
+    "type": "Single Purchase"
+})
 
     return layout(f"""
     <div class="success">
@@ -1224,7 +1225,7 @@ def admin():
     order_rows = ""
     total_sales = 0
 
-    for o in orders:
+    for o in sorted(orders, key=lambda x: x["datetime"], reverse=True):
         total_sales += o["subtotal"]
         order_rows += f"""
         <tr>
