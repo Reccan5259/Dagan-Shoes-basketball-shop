@@ -1051,6 +1051,10 @@ def checkout():
         return redirect("/login")
 
     cart_items = session.get("cart", [])
+
+    if not cart_items:
+        return layout("<div class='warning'><h2>Your cart is empty.</h2></div>")
+
     payment_method = request.form["payment_method"]
     customer_name = request.form["customer_name"]
     address = request.form["address"]
@@ -1062,27 +1066,37 @@ def checkout():
         size = item["size"]
         quantity = item["quantity"]
 
-        if p["sizes"].get(size, 0) >= quantity:
-            p["sizes"][size] -= quantity
+        if not p:
+            return layout("<div class='warning'><h2>Product not found.</h2></div>")
 
-            orders.append({
-                "tracking": tracking,
-                "customer": session["username"],
-                "customer_name": customer_name,
-                "address": address,
-                "product": p["name"],
-                "brand": p["brand"],
-                "category": p["category"],
-                "size": size,
-                "quantity": quantity,
-                "price": p["price"],
-                "subtotal": p["price"] * quantity,
-                "payment_method": payment_method,
-                "date": now.strftime("%B %d, %Y"),
-                "time": now.strftime("%I:%M:%S %p"),
-                "status": "Processing",
-                "type": "Cart Checkout"
-            })
+        if p["sizes"].get(size, 0) < quantity:
+            return layout(f"<div class='warning'><h2>Not enough stock for {p['name']} size {size}.</h2></div>")
+
+    for item in cart_items:
+        p = find_product(item["product_id"])
+        size = item["size"]
+        quantity = item["quantity"]
+
+        p["sizes"][size] -= quantity
+
+        orders.append({
+            "tracking": tracking,
+            "customer": session["username"],
+            "customer_name": customer_name,
+            "address": address,
+            "product": p["name"],
+            "brand": p["brand"],
+            "category": p["category"],
+            "size": size,
+            "quantity": quantity,
+            "price": p["price"],
+            "subtotal": p["price"] * quantity,
+            "payment_method": payment_method,
+            "date": now.strftime("%B %d, %Y"),
+            "time": now.strftime("%I:%M:%S %p"),
+            "status": "Processing",
+            "type": "Cart Checkout"
+        })
 
     session["cart"] = []
 
