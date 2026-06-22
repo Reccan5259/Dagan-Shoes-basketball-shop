@@ -89,7 +89,7 @@ products = [
     {
         "id": 9, "name": "Adidas Samba OG", "brand": "Adidas", "category": "Casual Shoes",
         "price": 5995,
-        "image": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=700",
+        "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/7e9202b4c47d43cd966a06747fece7b9_9366/SAMBA_OG_SHOES_White_IH9059_09_standard.jpg",
         "sizes": {"6": 4, "7": 5, "8": 5, "9": 4, "10": 2},
         "description": "Classic casual sneakers for everyday streetwear.",
         "trending": True, "new_arrival": False, "rating": 4.8, "reviews": 410
@@ -97,7 +97,7 @@ products = [
     {
         "id": 10, "name": "Nike Vomero 5", "brand": "Nike", "category": "Casual Shoes",
         "price": 8995,
-        "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS89deJ5rCffTmfvJi8j8PYampZHjY_M_1WkSF3cbAfqvrJvIS0P-JuLoZG&s=10",
         "sizes": {"6": 3, "7": 5, "8": 5, "9": 4, "10": 2},
         "description": "Comfortable lifestyle sneakers with running-shoe style.",
         "trending": True, "new_arrival": False, "rating": 4.9, "reviews": 380
@@ -105,7 +105,7 @@ products = [
     {
         "id": 11, "name": "New Balance 530", "brand": "New Balance", "category": "Casual Shoes",
         "price": 5995,
-        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=700",
+        "image": "https://www.footlocker.ph/media/catalog/product/0/8/0803-NEWMR530SGD00W11H-1.jpg?width=300&height=300&quality=80&fit=cover",
         "sizes": {"6": 3, "7": 5, "8": 5, "9": 4},
         "description": "Popular retro runners for daily casual wear.",
         "trending": True, "new_arrival": False, "rating": 4.8, "reviews": 330
@@ -113,7 +113,7 @@ products = [
     {
         "id": 12, "name": "Asics Gel-Kayano 14", "brand": "Asics", "category": "Casual Shoes",
         "price": 8995,
-        "image": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB_3mNgIpQPLsIdusYtdj5CoxYI8ZZOgEiebpZNL7nahQPp2AX5KjXOks&s=10",
         "sizes": {"6": 3, "7": 4, "8": 5, "9": 3},
         "description": "Retro running sneakers with lifestyle comfort.",
         "trending": True, "new_arrival": True, "rating": 4.8, "reviews": 300
@@ -121,7 +121,7 @@ products = [
     {
         "id": 13, "name": "Onitsuka Tiger Mexico 66", "brand": "Onitsuka Tiger", "category": "Casual Shoes",
         "price": 6995,
-        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj_pri6zYs79VEhXEkoHUW9ELTXpC5u-Md3MBRjyJt4ULJmq5WLKs-80&s=10",
         "sizes": {"6": 3, "7": 5, "8": 4, "9": 3},
         "description": "Classic low-profile sneakers for clean outfits.",
         "trending": True, "new_arrival": False, "rating": 4.8, "reviews": 360
@@ -131,23 +131,23 @@ products = [
     {
         "id": 14, "name": "Crocs Echo Clog", "brand": "Crocs", "category": "Clogs",
         "price": 4495,
-        "image": "https://images.unsplash.com/photo-1622920799137-86c891159e44?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNygTayem4lQb8aPX1VZR1FQmQAgoIalZPdMAJFJOf0w&s=10",
         "sizes": {"6": 4, "7": 5, "8": 5, "9": 4, "10": 3},
         "description": "Trending comfortable clogs with bold styling.",
         "trending": True, "new_arrival": True, "rating": 4.8, "reviews": 290
     },
     {
-        "id": 15, "name": "Crocs Classic Clog", "brand": "Crocs", "category": "Clogs",
+        "id": 15, "name": "Classic Clogs", "brand": "Crocs", "category": "Clogs",
         "price": 3495,
-        "image": "https://images.unsplash.com/photo-1621341841928-24e3ca4c5163?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaJ_cUEK0LuEO2bN-_cQayIAOt3MPPH5-CGZ6Y-rGVZQnRikCK_wSENek&s=10",
         "sizes": {"6": 5, "7": 6, "8": 6, "9": 4, "10": 3},
         "description": "Comfortable everyday clogs for casual use.",
         "trending": True, "new_arrival": False, "rating": 4.7, "reviews": 550
     },
     {
-        "id": 16, "name": "Nike Calm Mule", "brand": "Nike", "category": "Clogs",
+        "id": 16, "name": "Crocs", "brand": "Nike", "category": "Clogs",
         "price": 3995,
-        "image": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=700",
+        "image": "https://www.jdsports.com.ph/cdn/shop/files/yR8.jpg?v=1759326830&width=5000",
         "sizes": {"6": 3, "7": 4, "8": 5, "9": 3},
         "description": "Minimal recovery mule for comfort and casual wear.",
         "trending": True, "new_arrival": True, "rating": 4.6, "reviews": 175
@@ -157,15 +157,15 @@ products = [
     {
         "id": 17, "name": "NY Yankees Black 59FIFTY", "brand": "New Era", "category": "New Era Cap",
         "price": 3495,
-        "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=700",
+        "image": "https://neweracap.ph/cdn/shop/files/14897776_02265776_2_1000x.jpg?v=1762444015",
         "sizes": {"Free Size": 12},
         "description": "Classic New Era fitted cap with Yankees logo.",
         "trending": True, "new_arrival": False, "rating": 4.8, "reviews": 320
     },
     {
-        "id": 18, "name": "LA Dodgers Blue 59FIFTY", "brand": "New Era", "category": "New Era Cap",
+        "id": 18, "name": "NYK Championship Cap", "brand": "New Era", "category": "New Era Cap",
         "price": 3495,
-        "image": "https://images.unsplash.com/photo-1575428652377-a2d80e2277fc?w=700",
+        "image": "https://neweracap.ph/cdn/shop/files/ny_3_1000x.jpg?v=1781399750",
         "sizes": {"Free Size": 10},
         "description": "Iconic Dodgers New Era cap for streetwear.",
         "trending": True, "new_arrival": False, "rating": 4.8, "reviews": 280
@@ -173,7 +173,7 @@ products = [
     {
         "id": 19, "name": "Lakers Snapback Cap", "brand": "New Era", "category": "New Era Cap",
         "price": 2795,
-        "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=700",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi9i_E_I7iXqJ8E1TqSnVC-ZGgxZAeNHZbHQ-yHoOhVw&s=10",
         "sizes": {"Free Size": 11},
         "description": "Lakers snapback cap for basketball fans.",
         "trending": True, "new_arrival": True, "rating": 4.7, "reviews": 210
@@ -181,17 +181,17 @@ products = [
 
     # JACKETS
     {
-        "id": 20, "name": "Nike Basketball Warmup Jacket", "brand": "Nike", "category": "Jackets",
+        "id": 20, "name": "Nike Jacket", "brand": "Nike", "category": "Jackets",
         "price": 4595,
-        "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=700",
+        "image": "https://m.media-amazon.com/images/I/51OpumKGjPL._AC_SL1400_.jpg",
         "sizes": {"S": 4, "M": 5, "L": 4, "XL": 2},
         "description": "Warm athletic jacket for pre-game and streetwear use.",
         "trending": False, "new_arrival": True, "rating": 4.5, "reviews": 120
     },
     {
-        "id": 21, "name": "Adidas Varsity Jacket", "brand": "Adidas", "category": "Jackets",
+        "id": 21, "name": "Adidas Jacket", "brand": "Adidas", "category": "Jackets",
         "price": 4995,
-        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700",
+        "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/f8a6da9d9b524a968959ad11016c52c2_9366/adidas_Z.N.E._Sportswear_Hoodie_Black_GT9780_01_laydown.jpg",
         "sizes": {"S": 3, "M": 5, "L": 4, "XL": 2},
         "description": "Classic varsity-inspired jacket with a sporty look.",
         "trending": True, "new_arrival": False, "rating": 4.6, "reviews": 145
